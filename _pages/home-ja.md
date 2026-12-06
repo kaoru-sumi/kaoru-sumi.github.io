@@ -42,6 +42,7 @@ nav: false
 - **2026–2028 — IEEE Computer Society Distinguished Visitor：** [Distinguished Visitorに選出](https://www.computer.org/profiles/kaoru-sumi)されました．IEEE，コンピューティング分野，技術コミュニティへの貢献が評価されたものです．
 - **基調講演：** 2026年10月29日，インド・ハイデラバードの[IEEE TEMSMET 2026](https://temsmet2026.sithyd.edu.in/)にて基調講演を行いました．
 - **新刊書籍：** [_Affective Learning and Serious Games_](https://www.routledge.com/Affective-Learning-and-Serious-Games/Sumi/p/book/9781041322627)，CRC Press / Taylor & Francis，2026年6月2日刊行．
+- **書評：** 著書『Affective Learning and Serious Games』の書評（Ghanis Putra Widhanarto執筆）が [_Educational Philosophy and Theory_](https://doi.org/10.1080/00131857.2026.2754148) に掲載されました（2026年10月29日オンライン公開）．
 - **招待講演：** [TED-HRI Workshop](https://sites.google.com/view/ted-hri/program?authuser=0)，IEEE RO-MAN 2026，北九州，2026年8月．
 - **General Chair：** [Persuasive 2026](https://2026.persuasivetech.org/)，函館，2026年3月．
 - **Volume Editor：** [_Persuasive Technology: PERSUASIVE 2026 Proceedings_](https://link.springer.com/book/10.1007/978-3-032-19687-3)，Springer LNCS 16476．
